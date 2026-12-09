@@ -1,5 +1,20 @@
 # Change Log
 
+## [1.0.10](https://github.com/Voxrame/luanti-ide-helper-vscode/releases/tag/1.0.10)
+ - Update `library` submodule.
+   * library 8c5af6f...2db1fe9 (1):
+     > Annotations: `EntityDefinition.on_punch()`: `damage` is `integer` (per engine 5.18).
+ - Update `library` submodule.
+   * library 2db1fe9...d427887 (1):
+     > Annotations: `hash_node_position` & `get_position_from_hash`
+ - Update `library` submodule.
+   * library d427887...2c3b240 (5):
+     > Precise `NodeDefinition`: use `MapVector`, `NodeTable`, `NodeMetaTable`, `ItemStackTable`, rewrite doc for `after_place_node` as in engine.
+     > Precise `core.register_on_punchplayer` & `core.register_on_player_receive_fields` return types.
+     > Precise `environment_access`: use `MapVector`, exactly `Entity?` for `core.add_item`
+     > Add `MetaDataTable`, `NodeMetaTable` & `NodeMetaTableInput` classes for precise annotating.
+     > Improve annotations for `ItemStack` & `ObjectRef`.
+
 ## [1.0.9](https://github.com/Voxrame/luanti-ide-helper-vscode/releases/tag/1.0.9)
  - Update `library` submodule.
    * library 6168e26...8c5af6f (2):
