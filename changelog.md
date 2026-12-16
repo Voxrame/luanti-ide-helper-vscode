@@ -1,5 +1,28 @@
 # Change Log
 
+## [1.0.11](https://github.com/Voxrame/luanti-ide-helper-vscode/releases/tag/1.0.11)
+ - Update `library` submodule.
+   * library 2c3b240...aac43f2 (2):
+     > Add `MoveResult`, `CollisionInfo`(`NodeCollisionInfo|ObjectCollisionInfo`) for precise `EntityDefinition.on_step()` annotation; provide docs matching actual engine behavior.
+     > `core.is_protected()`: types annotation, precise doc.
+ - Update `library` submodule.
+   * library aac43f2...d9354d9 (1):
+     > Add fogotten `end` to close function.
+ - Update `library` submodule.
+   * library d9354d9...17bf9a6 (5):
+     > Add `WearBarParams` classes, add `ItemStack:get_wear_bar_params()`, `ItemDefinition.wear_color`.
+     > ItemStack: precise `:add_item()`, `:get_name()`.
+     > ItemStack: add `:set_metadata()`, `:equals()`.
+     > ItemStack: add `:add_wear_by_uses()`, `:get_description()`, `:get_short_description()`.
+     > Add `ColorTable` and use as variant of `ColorSpec`.
+ - Update `library` submodule.
+   * library 17bf9a6...67033e1 (1):
+     > Add `ToolCapabilities` classes, precise annotations and use in `ItemDefinition`, `ItemStack` and `ItemStackMetaRef`.
+ - Update `library` submodule.
+   * library 67033e1...2b19b86 (2):
+     > ItemStack: precise `clear()`, `replace()`, `to_table()` and use `integer` types.
+     > ItemStack: precise `set_name`, set_count`, `add_wear`, `set_wear`.
+
 ## [1.0.10](https://github.com/Voxrame/luanti-ide-helper-vscode/releases/tag/1.0.10)
  - Update `library` submodule.
    * library 8c5af6f...2db1fe9 (1):
